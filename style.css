@@ -1,0 +1,47 @@
+body {
+    background-color: black;
+    font-family: Arial;
+}
+
+section {
+    background: #0d0d0d;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+.glow-img {
+    border: 5px solid pink;
+    box-shadow: 0 0 25px pink;
+}
+
+.service-card {
+    background: #111;
+    color: white;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px pink;
+}
+
+.project-img {
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-img:hover {
+    transform: scale(1.05);
+}
+body {
+  background: linear-gradient(270deg, #00d4ff, #6a00ff, #ff4d6d);
+  background-size: 600% 600%;
+  animation: gradientAnimation 20s ease infinite;
+}
+
+@keyframes gradientAnimation {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
